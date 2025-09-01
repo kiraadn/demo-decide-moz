@@ -1,0 +1,19 @@
+/* Remove todos os estilos conflituosos */
+/* Deixe apenas o essencial para não interferir com Tailwind */
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Remove os estilos do #root que estavam limitando o layout */
+#root {
+  /* Removemos: max-width, margin, padding, text-align */
+  /* Para deixar o componente ocupar toda a tela */
+}
+
+/* Remove outros estilos desnecessários */
